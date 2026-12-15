@@ -1,0 +1,6 @@
+1. Create a free account at github.com and make a new repository (e.g. "island").
+2. Click "uploading an existing file", then drag in everything INSIDE the IslandApp folder
+   (including the hidden .github folder) and commit.
+3. Open the Actions tab and wait for "Build APK" to finish (about 3-5 minutes).
+4. Open the finished run, download the "Island-APK" artifact, unzip it to get app-debug.apk.
+5. Send app-debug.apk to your phone and tap it to install (allow "Install unknown apps" if asked).
